@@ -99,7 +99,7 @@ CodeWave/
 | --------------- | :-----------: | :-----------: | ------------------------------------------------ |
 | **SPRINT 1** | 07/09 - 27/09 | Concluído ✅ | [MVP 1](https://github.com/Code-Wave-ADS/CodeWave/blob/main/docs/MVP/Sprint1.md) |
 | **SPRINT 2** | 05/10 - 25/10 | Concluído ✅ | [MVP 2](https://github.com/Code-Wave-ADS/CodeWave/blob/main/docs/MVP/Sprint2.md) |
-| **SPRINT 3** | 02/11 - 22/11 | Em andamento ⏳ | [MVP 3](https://github.com/Code-Wave-ADS/CodeWave/blob/main/docs/MVP/Sprint3.md) |
+| **SPRINT 3** | 02/11 - 22/11 | Concluído ✅ | [MVP 3](https://github.com/Code-Wave-ADS/CodeWave/blob/main/docs/MVP/Sprint3.md) |
 
 ## 📕 Manual de Instalação <a id = "manual"></a>
 
