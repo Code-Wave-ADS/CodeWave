@@ -15,7 +15,7 @@
 </p>
 <BR><BR>
 
->Status da Sprint 3: Em andamento ⏳
+>Status da Sprint 3: Concluído ✅
 >
 >Vídeo da Sprint 3: [Vídeo ](https://youtu.be/u-iwHuZSnDM)🎥
 <BR>
